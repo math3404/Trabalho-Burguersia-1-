@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burguer&Cia</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav id="menu-container">
+            <ul class="menu">
+                <p class="title">Burguer&Cia</p>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#produto">Produtos</a></li>
+                <li><a href="index.html#avaliacao">Avaliações</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li><a href="login.html#login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="produto-container carrinho">
+        <div class="produtos-list">
+            <div class="pedido-item">
+                <img src="marinada.jpg" alt="Hambúrguer Clássico">
+                <div class="produto-info">
+                    <h3>Hambúrguer ao Molho</h3>
+                    <p>uma deliciosa versão sofisticada e saborosa que combina o clássico sanduíche com elementos da
+                        culinária italiana</p>
+                    <div class="produto-footer">
+                        <span class="preco">R$ 27,00</span>
+                        <button data-item="hamburguer" id="btn-adicionar" class="btn-adicionar">Adicionar ao
+                            Pedido</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pedido-item">
+                <img src="hot-dog.jpg" alt="Hot Dog Gourmet">
+                <div class="produto-info">
+                    <h3>Hot Dog Gourmet</h3>
+                    <p>hot-dog suculento com bacon caramelizado e mostarda.</p>
+                    <div class="produto-footer">
+                        <span class="preco">R$ 22,00</span>
+                        <button data-item="hotdog" id="btn-adicionar" class="btn-adicionar">Adicionar ao Pedido</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pedido-item">
+                <img src="salame.jpg" alt="Sanduíche de Salame">
+                <div class="produto-info">
+                    <h3>Sanduíche de Saleme</h3>
+                    <p>Lanche que combina o sabor salgado do salame com a leveza e o crocante do croissant.</p>
+                    <div class="produto-footer">
+                        <span class="preco">R$ 30,00</span>
+                        <button data-item="salame" id="btn-adicionar" class="btn-adicionar">Adicionar ao Pedido</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <aside class="pedido-sidebar">
+            <div class="pedido-card">
+                <h3>Pedido</h3>
+                <div id="pedido-list" class="pedido-list"></div>
+                <div class="pedido-total">Total:R$ <strong id="total">0</strong></div>
+                <button id="btn-finalizar" class="btn-finalizar">Finalizar Pedido</button>
+            </div>
+            <div class="add-pedido">
+
+            </div>
+        </aside>
+    </main>
+
+    <footer class="login-rodape">
+        <p>© 2025 Burguer&Cia. Todos os direitos reservados.</p>
+        <div class="redes-social">
+            <a href="https://web.whatsapp.com/" target="_blank"><img src="whatsap.png" alt="WhatsApp" width="20px"></a>
+            <a href="https://www.instagram.com/" target="_blank"> <img src="instagram.png" alt="Instagram"
+                    width="20px"></a>
+            <a href="https://www.facebook.com/" target="_blank"><img src="facebook.png" alt="Facebook" width="20px"></a>
+        </div>
+    </footer>
+    <script src="carrinho.js"></script>
+</body>
+
+</html>
